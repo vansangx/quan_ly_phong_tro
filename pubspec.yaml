@@ -1,0 +1,49 @@
+name: projects
+description: "Ứng dụng quản lý phòng trọ đa nền tảng."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Thư viện quản lý trạng thái, điều hướng và dependency injection
+  get: ^4.6.6
+  intl: ^0.19.0
+  share_plus: ^13.0.0
+  get_storage: ^2.1.1
+
+  # Firebase dependencies
+  firebase_core: ^4.14.0
+  firebase_auth: ^6.6.1
+  cloud_firestore: ^6.9.0
+  firebase_messaging: ^16.6.0
+  firebase_storage: ^13.0.0
+
+  # Image handling
+  image_picker: ^1.1.2
+
+  # Networking
+  http: ^1.2.2
+
+  # File handling & Word export
+  path_provider: ^2.1.5
+
+  cupertino_icons: ^1.0.8
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+
+  # Khai báo thư mục chứa tài nguyên hình ảnh (nếu có dùng sau này)
+  # assets:
+  #   - assets/images/
